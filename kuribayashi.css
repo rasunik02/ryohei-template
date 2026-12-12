@@ -160,8 +160,7 @@
   position:relative; display:block; height:6px; background:#14171c;
   clip-path:polygon(0 0,100% 0,calc(100% - 5px) 100%,0 100%);
 }
-.kb-bar::after{
-  content:""; position:absolute; left:0; top:0; bottom:0; width:var(--p,100%);
+.kb-bar > i{display:block;position:absolute;left:0;top:0;bottom:0;width:100%;font-style:normal;
   background:linear-gradient(90deg,var(--c,#b3122a),var(--c2,#ff3050));
   transition:width .6s ease;
 }
